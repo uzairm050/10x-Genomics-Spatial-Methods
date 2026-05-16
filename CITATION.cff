@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use or reference this analysis, please cite the following."
+title: "Spatial Transcriptomics Analysis with Squidpy and Scanpy"
+type: software
+authors:
+  - family-names: Malik
+    given-names: Uzair
+    url: "https://github.com/uzairmalik"
+repository-code: "https://github.com/uzairmalik/spatial-transcriptomics-squidpy"
+license: MIT
+date-released: 2025-04-25
+references:
+  - type: article
+    title: "Squidpy: a scalable framework for spatial omics analysis"
+    authors:
+      - family-names: Palla
+        given-names: Giovanni
+    journal: "Nature Methods"
+    volume: 19
+    year: 2022
+    doi: "10.1038/s41592-021-01358-2"
+  - type: article
+    title: "SCANPY: large-scale single-cell gene expression data analysis"
+    authors:
+      - family-names: Wolf
+        given-names: "F. Alexander"
+    journal: "Genome Biology"
+    volume: 19
+    year: 2018
+    doi: "10.1186/s13059-017-1382-0"
+  - type: article
+    title: "SpatialData: an open and universal data framework for spatial omics"
+    authors:
+      - family-names: Marconato
+        given-names: Luca
+    journal: "Nature Methods"
+    volume: 21
+    year: 2024
+    doi: "10.1038/s41592-024-02212-x"

@@ -1,10 +1,5 @@
 # 🔬 Spatial Transcriptomics Analysis with Squidpy & Scanpy
 
-**Author:** Uzair Malik  
-**GitHub:** [github.com/uzairmalik](https://github.com/uzairmalik)  
-**Tools:** Squidpy · Scanpy · SpatialData · AnnData  
-**Reference genome / platforms:** 10x Xenium · 10x Visium · MERFISH
-
 ---
 
 ## 📋 Table of Contents
